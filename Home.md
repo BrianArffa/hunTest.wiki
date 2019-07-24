@@ -1,2 +1,2 @@
 Welcome to the hunTest wiki!
-WE need to add directions here
+We need to add directions here
